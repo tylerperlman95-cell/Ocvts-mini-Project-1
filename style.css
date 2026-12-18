@@ -137,8 +137,13 @@ figure {
 figure img {
     display: block;
     width: 100%;
-    max-height: 360px;
+    height: 240px;
     object-fit: cover;
+}
+
+#apps figure img {
+    height: 280px;
+    object-fit: contain;
 }
 
 figcaption {
